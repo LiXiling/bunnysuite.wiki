@@ -4,28 +4,28 @@ Genereller Aufbau aller Tests:
 * wir lassen die unabhängige Variable vom Minimal- bis zum Maximalwert laufen, erhöhen jede Sekunde schrittweise, messen während der foldenden Sekunde die Framerate und loggen dann den Mittelwert als "UV-Framerate-Tupel", z.B. (2000, 64.3445)
 * daraus kann man später schicke Vergleichsdiagramme bauen, also die Graphen der einzelnen Frameworks in ein Diagramm legen
 
-Folgende Parameter für die Tests gibt es (# heißt int, ? heißt String):
+Folgende Parameter für die Tests gibt es:
 
 Standard-Tests:
-# Anzahl Bunnies normal
-# Anzahl Bunnies gedreht
-# Anzahl Bunnies skaliert
-? welche Grafik als Bunny benutzt wird
+* Anzahl Bunnies normal
+* Anzahl Bunnies gedreht
+* Anzahl Bunnies skaliert
+* Name der Grafik, die als Bunny benutzt wird
 
 Animationen:
-# Anzahl animierter Bunnies
-? welche Grafik als animierter Bunny benutzt wird
+* Anzahl animierter Bunnies
+* Name der Grafik, die als animierter Bunny benutzt wird
 
 Primitive:
-# Anzahl Linien
-# Anzahl Rechtecke
-# Anzahl Kreise
-# Anzahl Dreiecke
-(kann man vielleicht auch zusammenfassen...)
+* Anzahl Linien
+* Anzahl Rechtecke
+* Anzahl Kreise
+* Anzahl Dreiecke
+* (kann man vielleicht auch zusammenfassen...)
 
 Text:
-# Anzahl Text rendern
-? welcher Text gerendert wird
-? welcher Font zum Textrendern verwendet wird
+* Anzahl Text rendern
+* welcher Text gerendert wird
+* welcher Font zum Textrendern verwendet wird
 
 Beim Aufruf eines Tests werden Werte für all diese Parameter angegeben. Außerdem wird ein Parameter als unabhängige Variable festgelegt mit min, max und step.
