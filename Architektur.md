@@ -1,0 +1,10 @@
+Konzept für Architektur: 
+
+* Es gibt eine EXE für jedes Framework. Diese EXE wird von einem Manager-Skript gestartet und bekommt Command-Line-Argumente übergeben. Syntax und Semantik der Argumente ist für jedes Framework dasselbe.
+* Der Ablauf von einem Test ist so: 
+1. Zuerst werden die Argumente analysiert, damit man weiß, welcher Test gemacht werden soll. 
+2. Das Logfile wird gestartet und wir schreiben die Settings hinein.
+3. Dann wird der Test ablaufen lassen. Einmal pro Sekunde wird die Anzahl der Bunnies und die Framerate geloggt.
+4. Wann der Test beendet ist, hängt von den Settings ab. Auf jeden Fall beendet sich die EXE dann.
+* Das Manager-Skript ist dafür zuständig, alle Tests nacheinander zu starten und anschließend die Logs zu analysieren und die Ergebnisse in ein übersichtliches Format zu bringen.
+* Das Manager-Skript selbst muss auch irgendwoher wissen, welche Tests wir jetzt haben wollen. Das wird erstmal als Variable definiert, später können wir auch ne GUI oder Command-Line draus machen.
