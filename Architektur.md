@@ -6,7 +6,7 @@ Konzept für Architektur:
 
 Der Ablauf von einem Test ist so:
 
-1. Zuerst werden die Argumente analysiert, damit man weiß, welcher Test gemacht werden soll. 
+1. Zuerst werden die Argumente analysiert, damit man weiß, welcher Test gemacht werden soll (in anderen Worten, wir setzen die Parameter). 
 2. Das Logfile wird gestartet und wir schreiben die Settings hinein.
 3. Dann wird der Test ablaufen lassen. Einmal pro Sekunde wird die Anzahl der Bunnies und die Framerate geloggt.
 4. Wann der Test beendet ist, hängt von den Settings ab. Auf jeden Fall beendet sich die EXE dann.
