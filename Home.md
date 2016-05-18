@@ -1,1 +1,3 @@
-Welcome to the bunnysuite wiki!
+[[Tests und Parameter]]
+[[Architektur]]
+[[Ideen]]
