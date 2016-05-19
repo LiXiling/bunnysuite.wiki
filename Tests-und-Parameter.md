@@ -2,6 +2,7 @@ Genereller Aufbau aller Tests:
 * es gibt eine unabhängige Variable, die spezifisch ist für einen Test (z.B. Anzahl von gezeichneten Objekten, Anzahl der gezeichneten Linien); wir definieren dafür Minimal- und Maximalwerte sowie die Schrittweite
 * es gibt außerdem eine abhängige Variable, das ist immer die Framerate
 * wir lassen die unabhängige Variable vom Minimal- bis zum Maximalwert laufen, erhöhen jede Sekunde schrittweise, messen während der foldenden Sekunde die Framerate und loggen dann den Mittelwert als "UV-Framerate-Tupel", z.B. (2000, 64.3445)
+* die anderen Parameter werden nur am Anfang festgelegt und bleiben während des Tests konstant
 * daraus kann man später schicke Vergleichsdiagramme bauen, also die Graphen der einzelnen Frameworks in ein Diagramm legen
 
 Folgende Parameter für die Tests gibt es:
