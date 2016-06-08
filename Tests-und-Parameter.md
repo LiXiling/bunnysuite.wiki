@@ -1,7 +1,7 @@
 Genereller Aufbau aller Tests:
 * es gibt eine unabhängige Variable n, die spezifisch ist für einen Test (z.B. Anzahl von gezeichneten Objekten, Anzahl der gezeichneten Linien); beim Starten des Tests werden hierzu Minimal- und Maximalwerte sowie die Schrittweite übergeben
 * es gibt außerdem eine abhängige Variable, das ist immer die Zeit, die ein Frame zum Rendern benötigt (in Sekunden)
-* wir lassen die unabhängige Variable vom Minimal- bis zum Maximalwert laufen, erhöhen alle 100 Frames schrittweise, messen während der foldenden 100 Frames die Zeit, die zum Rendern benötigt wird, und loggen dann "UV-Zeit-Tupel", z.B. (2000, 0.11231)
+* wir lassen die unabhängige Variable vom Minimal- bis zum Maximalwert laufen, erhöhen alle 100 Frames schrittweise, messen während der foldenden 10 Frames die Zeit, die zum Rendern benötigt wird, und loggen dann "UV-Zeit-Tupel", z.B. (2000, 0.11231)
 * die Datenreihen der verschiedenen Frameworks werden jeweils pro Test in einem Diagramm miteinander verglichen
 
 Hier werden alle Tests beschrieben. Es wird jeweils genau definiert, was in jedem Frame gezeichnet wird; n ist die unabhängige Variable:
