@@ -8,5 +8,5 @@ Der Ablauf von einem Test ist so:
 
 1. Zuerst werden die Parameter eingelesen (über Command-Line). 
 2. Das Logfile wird gestartet und wir schreiben die Settings hinein.
-3. Dann wird der Test ablaufen lassen. Einmal pro Sekunde wird der Wert der unabhängigen Variable und die Framerate geloggt.
+3. Dann wird der Test ablaufen lassen. Einmal pro Sekunde wird der Wert der unabhängigen Variable und die Renderzeit pro Frame (in s) geloggt.
 4. Wann der Test beendet ist, hängt von den Settings ab. Auf jeden Fall beendet sich die EXE dann.
