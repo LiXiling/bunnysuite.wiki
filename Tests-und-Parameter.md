@@ -9,4 +9,7 @@ Hier werden alle Tests beschrieben. Es wird jeweils genau definiert, was in jede
 Standard-Tests:
 * "standard": n Bunnies werden in die linke obere Ecke gezeichnet. (Patrick, SDL)
 * "random": n Bunnies werden in jedem Frame an eine neue zufällige Stelle gezeichnet. (Patrick, SDL)
+* "scaled": 
+* "multitexture": n Bunnies werden an zufällige feste Position gezeichnet. Jeder Bunny hat eine feste Textur, die zufällig aus drei Texturen ausgewählt wird.
+* "texturechange": n Bunnies werden an zufällige feste Position gezeichnet. Mit jedem Frame bekommt jeder Bunny eine zufällig aus drei Texturen ausgewählte neue Textur.
 
