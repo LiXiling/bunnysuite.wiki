@@ -5,6 +5,6 @@
 
 [[Tests und Parameter]]
 
-[[Architektur]]
+[[Architektur (de)] [Architecture (en)]]
 
 [[Ideen]]
