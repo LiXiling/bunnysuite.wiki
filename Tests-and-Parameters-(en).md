@@ -9,7 +9,7 @@ These are the definitions for all available tests. n is the independent variable
 Standard-Tests:
 * "standard": n Bunnies are drawn at a fixed position (upper left corner). (Patrick, SDL)
 * "random": n Bunnies are drawn each frame at a new, random position. (Patrick, SDL)
-* "scaled": n Bunnies are drawn at a random fixed position. With each frame, the scale of each bunny is changed (initial growth +0.1). Once the scale >=5 or <=0.2, the growth rate is inversed (*-1). (Victor, LibGDL)
-* "multitexture": n Bunnies are drawn at a random fixed position. Each bunny has a fixed texture, chosen randomly from 3 textures. (Victor, LibGDL)
+* "scaled": n Bunnies are drawn at a random fixed position. With each frame, the scale of each bunny is changed (initial growth +0.1). Once the scale >=5 or <=0.2, the growth rate is inversed (*-1). (Victor, LibGDX)
+* "multitexture": n Bunnies are drawn at a random fixed position. Each bunny has a fixed texture, chosen randomly from 3 textures. (Victor, LibGDX)
 * "texturechange": n Bunnies are drawn at a random fixed position. With each frame each bunny changes its texture randomly to one out of 3 textures. (Max, XNA)
 * "animation": n Bunnies are drawn at the upper left corner. Each bunny is initialized with a random speed value in X and Y direction. Once a bunny reaches the border of the frame, its direction is reversed. It is also affected by gravity. Both X and Y speed have a max Value. With each frame the Position of each bunny is updated according to its speed. This gives the illusion of a jumping animation. (Max, XNA)
