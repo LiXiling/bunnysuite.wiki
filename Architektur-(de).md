@@ -8,5 +8,5 @@ Der Ablauf eines Tests:
 
 1. Zuerst werden die Parameter eingelesen (über Command-Line). 
 2. Das Logfile wird gestartet und wir schreiben die Settings hinein.
-3. Dann wird der Test ablaufen gelassen. Einmal pro Drawcall wird der Wert der unabhängigen Variable und die Renderzeit für diesen Frame (in s) geloggt.
+3. Dann wird der Test ablaufen gelassen. Einmal pro 10 Drawcalls wird der Wert der unabhängigen Variable und die durchschnittliche Renderzeit der 10 Frames (in s) geloggt.
 4. Wann der Test beendet ist, hängt von den Settings ab. Auf jeden Fall beendet sich die EXE dann.
