@@ -3,7 +3,8 @@
 * Tutor: Robert Konrad, robert.konrad@httc.de
 
 
-[[Tests und Parameter]]
+[[Tests und Parameter (de)]]
+[[Tests and Parameter (en)]]
 
 [[Architektur (de)]]
 [[Architecture (en)]]
