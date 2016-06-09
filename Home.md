@@ -4,7 +4,7 @@
 
 
 [[Tests und Parameter (de)]]
-[[Tests and Parameter (en)]]
+[[Tests and Parameters (en)]]
 
 [[Architektur (de)]]
 [[Architecture (en)]]
