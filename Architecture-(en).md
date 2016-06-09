@@ -8,5 +8,5 @@ Test Procedure:
 
 * Test parameters are read as command line arguments.
 * A Logfile is created and the test settings are written to the log.
-* The test is then started. Once per drawcall the independent parameter (e.g. # of bunnies) is saved together with the render time for this frame (delta time) in seconds.
+* The test is then started. Once per 10 drawcalls the independent parameter (e.g. # of bunnies) is saved together with the average render time for these frames (delta time) in seconds.
 * The end of the Test is defined in the Test settings. When the end is reached, the program exits normally.
