@@ -4,7 +4,7 @@ Genereller Aufbau aller Tests:
 * wir lassen die unabhängige Variable vom Minimal- bis zum Maximalwert laufen, erhöhen alle 10 Frames schrittweise, messen während der foldenden 10 Frames die Zeit, die zum Rendern benötigt wird, und loggen dann "UV-Zeit-Tupel", z.B. (2000, 0.11231)
 * die Datenreihen der verschiedenen Frameworks werden jeweils pro Test in einem Diagramm miteinander verglichen
 
-Tests sind Kombinationen von Flags. Hier werden alle Flags beschrieben. Es wird jeweils genau definiert, was in jedem Frame gezeichnet wird; n ist die unabhängige Variable:
+Tests sind Kombinationen von Flags. Hier werden alle Flags beschrieben. Es wird jeweils genau definiert, was in jedem Frame gezeichnet wird; n ist die unabhängige Variable. Wenn gar kein Flag definiert wird, ist das Standardverhalten so, dass n bewegungslose Bunnies mit der Textur wabbit_0 an der linken oberen Ecke gezeichnet werden.
 
 Standard-Flags:
 * "no_output": es wird gar nichts gezeichnet, aber die Berechnungen für alle anderen Flags werden durchgeführt.
