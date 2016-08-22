@@ -17,5 +17,9 @@ Standard-Flags:
 * "thin": Zusätzlich zu den vorhandenen Texturen wird die Textur wabbit_y hinzugefügt, die viel Voll-Transparenz enthält.
 * "texturechange": Mit jedem Frame bekommt jeder Bunny eine neue zufällige Textur aus dem Texturenpool zugewiesen. (Max, XNA)
 * "animation": n Bunnies werden in die linke obere Ecke gezeichnet und mit zufälliger Geschwindigkeit in X und Y Richtung initialisiert. Mit jedem Frame wird die Position jedes Bunnies mit seiner Geschwindigkeit neu berechnet. Die Y Geschwindigkeit wird zusätzlich durch "Schwerkraft" in jedem Frame beeinflusst. Wenn die Ränder des Frames erreicht werden, wird die Richtung umgekehrt. Dies führt zum Eindruck einer Hüpf-Animation für die Bunnies. (Max, XNA)
-* "triangles": Anstelle von Bunnies werden Dreiecke gezeichnet.
+* "triangles": Anstelle von Bunnies werden Dreiecke gezeichnet mit den Punkten (0,37), (26,37), (13,0)
+* "circles": Anstelle von Bunnies werden Kreise gezeichnet mit dem Radius 13.
+* "squares": Anstelle von Bunnies werden Quadrate gezeichnet mit den Punkten (0,0), (26,37)
+* "particles": Irgendeine nette Choreografie von Punkten und so... (TODO genauer definieren)
+* "text": Anstelle von Bunnies wird ein Text ("Hello World!") gerendert
 
