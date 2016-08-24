@@ -17,7 +17,7 @@ Flags:
 * "thin": Zusätzlich zu den vorhandenen Texturen wird die Textur wabbit_y hinzugefügt, die viel Voll-Transparenz enthält.
 * "texturechange": Mit jedem Frame bekommt jeder Bunny eine neue zufällige Textur aus dem Texturenpool zugewiesen. (Max, XNA)
 * "animation": n Bunnies werden in die linke obere Ecke gezeichnet und mit zufälliger Geschwindigkeit in X und Y Richtung initialisiert. Mit jedem Frame wird die Position jedes Bunnies mit seiner Geschwindigkeit neu berechnet. Die Y Geschwindigkeit wird zusätzlich durch "Schwerkraft" in jedem Frame beeinflusst. Wenn die Ränder des Frames erreicht werden, wird die Richtung umgekehrt. Dies führt zum Eindruck einer Hüpf-Animation für die Bunnies. (Max, XNA)
-* "hd": Die Textur wabbit_hd wird in den Texturenpool hinzugefügt und Bunnies mit dieser Textur werden auf die Höhe 37 herunterskaliert (Victor, LibGDX)
+* "hdtexture": Die Textur wabbit_hd wird in den Texturenpool hinzugefügt und Bunnies mit dieser Textur werden auf die Höhe 37 herunterskaliert (Victor, LibGDX)
 * "triangles": Anstelle von Bunnies werden Dreiecke zufälliger Farbe gezeichnet mit den Eckpunkten (0,37), (26,37), (13,0) (Patrick, SDL)
 * "circles": Anstelle von Bunnies werden Kreise zufälliger Farbe gezeichnet mit dem Radius 13. (Patrick, SDL)
 * "rectangles": Anstelle von Bunnies werden Rechtecke zufälliger Farbe gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
