@@ -17,11 +17,10 @@ Flags:
 * "thin": Zusätzlich zu den vorhandenen Texturen wird die Textur wabbit_y hinzugefügt, die viel Voll-Transparenz enthält.
 * "texturechange": Mit jedem Frame bekommt jeder Bunny eine neue zufällige Textur aus dem Texturenpool zugewiesen. (Max, XNA)
 * "animation": n Bunnies werden in die linke obere Ecke gezeichnet und mit zufälliger Geschwindigkeit in X und Y Richtung initialisiert. Mit jedem Frame wird die Position jedes Bunnies mit seiner Geschwindigkeit neu berechnet. Die Y Geschwindigkeit wird zusätzlich durch "Schwerkraft" in jedem Frame beeinflusst. Wenn die Ränder des Frames erreicht werden, wird die Richtung umgekehrt. Dies führt zum Eindruck einer Hüpf-Animation für die Bunnies. (Max, XNA)
-* "triangles": Anstelle von Bunnies werden Dreiecke gezeichnet mit den Punkten (0,37), (26,37), (13,0) (Patrick, SDL)
-* "circles": Anstelle von Bunnies werden Kreise gezeichnet mit dem Radius 13. (Patrick, SDL)
-* "rectangles": Anstelle von Bunnies werden Rechtecke gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
-* "lines": Anstelle von Bunnies werden Linien gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
-* "particles": Anstelle von Bunnies werden Punkte gezeichnet. (Patrick, SDL)
-* "particleanim": Realistischer Partikeleffekt (TODO: genauer definieren, orientiert an Game-Tech-VL)
-* "texts": Anstelle von Bunnies wird ein Text ("Hello World!") gerendert
+* "triangles": Anstelle von Bunnies werden Dreiecke zufälliger Farbe gezeichnet mit den Eckpunkten (0,37), (26,37), (13,0) (Patrick, SDL)
+* "circles": Anstelle von Bunnies werden Kreise zufälliger Farbe gezeichnet mit dem Radius 13. (Patrick, SDL)
+* "rectangles": Anstelle von Bunnies werden Rechtecke zufälliger Farbe gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
+* "lines": Anstelle von Bunnies werden Linien zufälliger Farbe gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
+* "particles": Anstelle von Bunnies werden Punkte zufälliger Farbe gezeichnet. (Patrick, SDL)
+* "texts": Anstelle von Bunnies wird ein Text ("Hello World!") in zufälliger Farbe gerendert
 
