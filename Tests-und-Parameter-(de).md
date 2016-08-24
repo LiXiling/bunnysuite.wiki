@@ -22,5 +22,5 @@ Flags:
 * "squares": Anstelle von Bunnies werden Rechtecke gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
 * "particles": Anstelle von Bunnies werden Punkte gezeichnet. (Patrick, SDL)
 * "particleanim": Realistischer Partikeleffekt (TODO: genauer definieren, orientiert an Game-Tech-VL)
-* "text": Anstelle von Bunnies wird ein Text ("Hello World!") gerendert
+* "texts": Anstelle von Bunnies wird ein Text ("Hello World!") gerendert
 
