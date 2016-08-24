@@ -20,6 +20,7 @@ Flags:
 * "triangles": Anstelle von Bunnies werden Dreiecke gezeichnet mit den Punkten (0,37), (26,37), (13,0) (Patrick, SDL)
 * "circles": Anstelle von Bunnies werden Kreise gezeichnet mit dem Radius 13. (Patrick, SDL)
 * "squares": Anstelle von Bunnies werden Rechtecke gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
+* "squares": Anstelle von Bunnies werden Linien gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
 * "particles": Anstelle von Bunnies werden Punkte gezeichnet. (Patrick, SDL)
 * "particleanim": Realistischer Partikeleffekt (TODO: genauer definieren, orientiert an Game-Tech-VL)
 * "texts": Anstelle von Bunnies wird ein Text ("Hello World!") gerendert
