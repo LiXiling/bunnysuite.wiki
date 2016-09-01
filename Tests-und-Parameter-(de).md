@@ -22,6 +22,6 @@ Flags:
 * "circles": Anstelle von Bunnies werden Kreise zufälliger Farbe gezeichnet mit dem Radius 13. (Patrick, SDL)
 * "rectangles": Anstelle von Bunnies werden Rechtecke zufälliger Farbe gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
 * "lines": Anstelle von Bunnies werden Linien zufälliger Farbe gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
-* "particles": Anstelle von Bunnies werden Punkte zufälliger Farbe gezeichnet. (Patrick, SDL)
+* "points": Anstelle von Bunnies werden Punkte zufälliger Farbe gezeichnet. (Patrick, SDL)
 * "texts": Anstelle von Bunnies wird ein Text ("Hello World!") in zufälliger Farbe gerendert (Patrick, SDL)
 
