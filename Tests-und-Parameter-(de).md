@@ -10,6 +10,7 @@ Flags:
 * "no_output": es wird gar nichts gezeichnet, aber die Berechnungen für alle anderen Flags werden durchgeführt.
 * "animation": n Bunnies werden in die linke obere Ecke gezeichnet und mit zufälliger Geschwindigkeit in X und Y Richtung initialisiert. Mit jedem Frame wird die Position jedes Bunnies mit seiner Geschwindigkeit neu berechnet. Die Y Geschwindigkeit wird zusätzlich durch "Schwerkraft" in jedem Frame beeinflusst. Wenn die Ränder des Frames erreicht werden, wird die Richtung umgekehrt. Dies führt zum Eindruck einer Hüpf-Animation für die Bunnies. (Max, XNA)
 * "alpha": Zusätzlich zu den vorhandenen Texturen wird die Textur wabbit_ghost hinzugefügt, die halb transparent ist
+* "bunnies": Es werden explizit texturierte Bunnies gerendert. Dieser Testparameter ist notwendig, wenn Primitive und Bunnies gleichzeitig in Tests gerendert werden sollen.
 * "circles": Anstelle von Bunnies werden Kreise zufälliger Farbe gezeichnet mit dem Radius 13. (Patrick, SDL)
 * "colorchange:" jedes Objekt, auch texturierte Bunnies, wechseln mit jedem Frame ihre Farbe.
 * "hdtexture": Die Textur wabbit_hd wird in den Texturenpool hinzugefügt und Bunnies mit dieser Textur werden auf die Höhe 37 herunterskaliert (Victor, LibGDX)
