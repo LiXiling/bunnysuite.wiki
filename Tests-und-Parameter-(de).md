@@ -8,8 +8,8 @@ Tests sind Kombinationen von Flags. Hier werden alle Flags beschrieben. Es wird 
 
 Flags:
 * "no_output": es wird gar nichts gezeichnet, aber die Berechnungen für alle anderen Flags werden durchgeführt.
-* "animation": n Bunnies werden in die linke obere Ecke gezeichnet und mit zufälliger Geschwindigkeit in X und Y Richtung initialisiert. Mit jedem Frame wird die Position jedes Bunnies mit seiner Geschwindigkeit neu berechnet. Die Y Geschwindigkeit wird zusätzlich durch "Schwerkraft" in jedem Frame beeinflusst. Wenn die Ränder des Frames erreicht werden, wird die Richtung umgekehrt. Dies führt zum Eindruck einer Hüpf-Animation für die Bunnies. (Max, XNA)
 * "alpha": Zusätzlich zu den vorhandenen Texturen wird die Textur wabbit_ghost hinzugefügt, die halb transparent ist
+* "animation": n Bunnies werden in die linke obere Ecke gezeichnet und mit zufälliger Geschwindigkeit in X und Y Richtung initialisiert. Mit jedem Frame wird die Position jedes Bunnies mit seiner Geschwindigkeit neu berechnet. Die Y Geschwindigkeit wird zusätzlich durch "Schwerkraft" in jedem Frame beeinflusst. Wenn die Ränder des Frames erreicht werden, wird die Richtung umgekehrt. Dies führt zum Eindruck einer Hüpf-Animation für die Bunnies. (Max, XNA)
 * "bunnies": Es werden explizit texturierte Bunnies gerendert. Dieser Testparameter ist notwendig, wenn Primitive und Bunnies gleichzeitig in Tests gerendert werden sollen.
 * "circles": Anstelle von Bunnies werden Kreise zufälliger Farbe gezeichnet mit dem Radius 13. (Patrick, SDL)
 * "colorchange:" jedes Objekt, auch texturierte Bunnies, wechseln mit jedem Frame ihre Farbe.
@@ -22,8 +22,8 @@ Flags:
 * "rectangles": Anstelle von Bunnies werden Rechtecke zufälliger Farbe gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
 * "scaled": Die Bunnies werden am Anfang mit einem zufälligen Faktor zwischen 0.2 und 5.0 skaliert (x- und y-Achse unabhängig)
 * "teleport": Die Bunnies werden in jedem Frame an neue zufällige Stellen gezeichnet.
-* "texturechange": Mit jedem Frame bekommt jeder Bunny eine neue zufällige Textur aus dem Texturenpool zugewiesen. (Max, XNA)
 * "texts": Anstelle von Bunnies wird ein Text ("Hello World!") in zufälliger Farbe gerendert (Patrick, SDL)
+* "texturechange": Mit jedem Frame bekommt jeder Bunny eine neue zufällige Textur aus dem Texturenpool zugewiesen. (Max, XNA)
 * "thin": Zusätzlich zu den vorhandenen Texturen wird die Textur wabbit_y hinzugefügt, die viel Voll-Transparenz enthält.
 * "tinted": jedes Objekt, auch texturierte Bunnies, werden mit einer zufaelligen Farbe gespawnt.
 * "triangles": Anstelle von Bunnies werden Dreiecke zufälliger Farbe gezeichnet mit den Eckpunkten (0,37), (26,37), (13,0) (Patrick, SDL)
