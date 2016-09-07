@@ -20,6 +20,7 @@ Flags:
 * "pulsation": Mit jedem Frame wird die Skalierung um ein "Wachstum" verändert (initial 0.1). Immer wenn die Skalierung >= 5 oder <= 0.2 ist, wird das Wachstum mit -1 multipliziert. (Victor, LibGDX)
 * "random": Die Bunnies werden am Anfang an eine zufällige Stelle gesetzt. (Patrick, SDL)
 * "rectangles": Anstelle von Bunnies werden Rechtecke zufälliger Farbe gezeichnet mit den Punkten (0,0), (26,37) (Patrick, SDL)
+* "rotation": Jedes Objekt wird pro Frame um 1 Grad um seinen Mittelpunkt im Uhrzeigersinn gedreht.
 * "scaled": Die Bunnies werden am Anfang mit einem zufälligen Faktor zwischen 0.2 und 5.0 skaliert (x- und y-Achse unabhängig)
 * "teleport": Die Bunnies werden in jedem Frame an neue zufällige Stellen gezeichnet.
 * "texts": Anstelle von Bunnies wird ein Text ("Hello World!") in zufälliger Farbe gerendert (Patrick, SDL)
