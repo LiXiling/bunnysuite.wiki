@@ -1,5 +1,5 @@
 Der Algorithmus für die Hüpf-Routine; Initialwerte: speedX = [0,5), speedY = [-2.5,2.5), gravity = 0.5
-
+```
 this.x += this.speedX;
 this.y += this.speedY;
 this.speedY += gravity;
@@ -22,3 +22,4 @@ if (this.y > maxY) {
 	this.speedY = 0;
 	this.y = minY;
 }
+```
